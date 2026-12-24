@@ -1,0 +1,5 @@
+
+runs/
+.env
+.env.txt
+__pycache__/
